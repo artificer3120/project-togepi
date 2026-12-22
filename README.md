@@ -33,7 +33,7 @@ Project Togepi is Operator 3120's working repository for building his own softwa
 
 ## License
 
-The code in this repository is licensed under the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html). The full text is in `LICENSE`. Anyone who ships or serves a modified version must publish their changes under the same license. For a commercial license, contact Lab3120.
+The code in this repository is licensed under the [MIT License](https://opensource.org/license/mit). The full text is in `LICENSE`.
 
 Lab3120's writing published here follows [3120 Zero](https://lab3120.earth/POLICIES/3120-ZERO), as noted in `docs/3120-ZERO.md`.
 
