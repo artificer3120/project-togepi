@@ -3,7 +3,6 @@ doc_type(s):
   - readme
 operator: Artificer
 local_unix: rocky.stiltzkin.1797897198
-client: alignerr
 project: claude-hfi-cli
 version: "2"
 tags:
@@ -21,7 +20,7 @@ Project Togepi is Operator 3120's working repository for building his own softwa
 ## Sub-projects
 
 > [!operator-note]
->  This project is intended to build sub-projects, and act as a resource for operator designs, concepts, or builds. No current projects have been listed yet.
+>  This project is intended to build sub-projects, and act as a resource for operator designs, concepts, or builds. The first is [Project Jeffries](projects/jeffries/README.md).
 
 ## What's here
 
